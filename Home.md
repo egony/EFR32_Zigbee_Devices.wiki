@@ -40,9 +40,9 @@
 
 ![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V5LAN_Schematic.png)
 
-Если плата собирается для LAN с ESP32, то компоненты, обведенные красным - обязательны.
+Если плата собирается с LAN на основе ESP32, то компоненты, обведенные красным - обязательны. Для LAN платы Ebyte NT1 они не нужны.
 
-Расположение компонентов на плате такое:
+Расположение компонентов на плате:
 
 ![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V5LAN_Layout.PNG)
         
