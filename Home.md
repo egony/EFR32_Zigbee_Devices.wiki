@@ -16,7 +16,7 @@
 
 ## Координатор V5LAN
 
-Почему V5LAN? Ну, просто клон стика SkyConnect [назвали V5](https://modkam.ru/2024/01/31/delaem-svoj-personalnyj-home-assistant-skyconnect/), а я приделал к нему LAN (даже два, об этом ниже) :) 
+Почему V5LAN? Ну, просто клон стика SkyConnect [назвали V5](https://modkam.ru/2024/01/31/delaem-svoj-personalnyj-home-assistant-skyconnect/), а я приделал к нему LAN (даже два) :) 
 
 Координатор V5 использует прошивку и bootloader от SkyConnect. Проблема бутлоадера SkyConnect в том, что его невозможно вызвать принудительно, кнопкой. Порывшись в репозитории с [прошивками от darkxst](https://github.com/darkxst/silabs-firmware-builder) стало очевидно, что стик slzb07 использует те же пины, что и SkyConnect, но при этом в его бутлоадер можно войти по кнопке. 
 
