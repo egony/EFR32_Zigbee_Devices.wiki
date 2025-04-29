@@ -82,15 +82,6 @@ V5LAN мною поддерживаться и развиваться не бу�
 
 За информацией о прошивках LAN плат следите в соответствующих разделах этой Wiki. 
 
-
-⚠️ СТРАНИЦА В РАЗРАБОТКЕ ⚠️ 
-⚠️ СТРАНИЦА В РАЗРАБОТКЕ ⚠️ 
-⚠️ СТРАНИЦА В РАЗРАБОТКЕ ⚠️ 
-
-
-
-
-
 # Координатор V6
 
 Координатор V6 ревизии 1.0 построен на базе модуля RF-Star [RF-BM-MG24B1](https://www.rfstariot.com/rf-bm-mg24b1-ble5-3-matter-zigbee-thread-efr32mg24-module_p105.html) с чипом **EFR32MG24**A410F1536IM48.
@@ -125,14 +116,17 @@ V5LAN мною поддерживаться и развиваться не бу�
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/E72_Antenna_Cut.jpg)
 
+Прошивка.....
 
-Порывшись в репозитории с [прошивками от darkxst](https://github.com/darkxst/silabs-firmware-builder) стало очевидно, что стик slzb07 использует те же 
+⚠️ СТРАНИЦА В РАЗРАБОТКЕ ⚠️ 
 
-Если я что-то и выложу, то будет это в [этом разделе](https://github.com/egony/EFR32_Zigbee_LAN/tree/main/firmware/V5) моего репозитория. Сейчас там просто сохранены бутлоадер и прошивка от slzb07.
+с [прошивками от darkxst](https://github.com/darkxst/silabs-firmware-builder) 
+
+Если я что-то и выложу, то будет это в [этом разделе](https://github.com/egony/EFR32_Zigbee_LAN/tree/main/firmware/V6) моего репозитория. Сейчас там просто сохранены бутлоадер и прошивка от slzb07.
 
 За информацией о прошивках LAN плат следите в соответствующих разделах этой Wiki. 
 
-[Герберы](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/files/V5LAN_rev1.1_gerber.zip) этой платы.
+[Герберы](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/files/V6LAN_rev1.0_gerber.zip) этой платы.
 
 
 
