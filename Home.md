@@ -62,7 +62,7 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 Расположение компонентов на плате:
 
-![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V5LAN_layout.png)
+![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V5LAN_Layout.png)
 
 Резистор R10 устанавливается с обратной стороны платы и его расположение там не очень удачно - плата экспериментальная, делалась для проверки всех вариантов, потому так и втиснуто.
         
