@@ -1,0 +1,2 @@
+⚠️ СТРАНИЦА В РАЗРАБОТКЕ ⚠️
+Оба координатора могут работать с двумя вариантами LAN плат - [Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1), (чип тот же, что в проекте [ZigbeeLink](https://github.com/ZigbeeLink/EFR32_version)) и с [WT32-ETH01](https://aliexpress.ru/popular/wt32-eth01), как в ZigStar.
