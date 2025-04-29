@@ -10,11 +10,9 @@
 
 Мои сетевые координаторы выполнены в форм-факторе [ZigStar](https://zig-star.com/projects/zigbee-gw-lan) - это обусловлено и доступностью комплектующих, и наличием корпусов. 
 
-Оба координатора могут работать с двумя вариантами LAN плат - [Ebyte NT1](https://www.cdebyte.com/products/NT1), (чип тот же, что в проекте [ZigbeeLink](https://github.com/ZigbeeLink/EFR32_version)) и с [WT32-ETH01](https://aliexpress.ru/popular/wt32-eth01), как в ZigStar.
-
 Координаторы работают с аппаратным управлением потока данных UART (hardware flow control сигналами RTS и CTS).
 
-Об особенностях LAN плат, об их прошивке и настройке будет рассказано ниже.
+Оба координатора могут работать с двумя вариантами LAN плат - [Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1), (чип тот же, что в проекте [ZigbeeLink](https://github.com/ZigbeeLink/EFR32_version)) и с [WT32-ETH01](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-WT32%E2%80%90ETH01), как в ZigStar. Об особенностях этих плат, об их прошивке и настройке рассказано по ссылкам в этом абзаце.
 
 Соединения плат показаны на фото. Обратите внимание на разъёмы - используются разъёмы с удлиненными ножками:
 
