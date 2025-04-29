@@ -44,7 +44,7 @@
 
 V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https://www.cdebyte.com/products/E104-BT11G-IPX) с чипом **EFR32MG21**A020F1024IM32.
 
-По ножкам чипа такая раскладка:
+По ножкам чипа раскладка такая:
 
 | **Назначение** | MG21 pin |
 | ----- | ----- | 
@@ -54,7 +54,7 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 | RTS | PB00 |
 | BOOT | PA00 |
 
-Универсальная схема для обоих вариантов LAN:
+Универсальная схема для обеих вариантов LAN плат:
 
 ![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V5LAN_Schematic.png)
 
