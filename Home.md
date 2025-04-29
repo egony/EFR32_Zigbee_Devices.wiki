@@ -56,7 +56,7 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 Расположение компонентов на плате:
 
-![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V5LAN_layout.PNG)
+![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V5LAN_layout.png)
         
 Антенна подключается к модулю через коаксиальный кабель - с одной стороны разъёмы IPX кабеля и модуля стыкуются, с другой стороны кабель припаивается к плате и центральному контакту разъёма RP-SMA.
 
