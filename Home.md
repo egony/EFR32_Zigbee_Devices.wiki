@@ -12,7 +12,7 @@
 
 Координаторы работают с аппаратным управлением потока данных UART (hardware flow control сигналами RTS и CTS).
 
-Оба координатора могут работать с двумя вариантами LAN плат - [Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1-(NS1)), (чип тот же, что в проекте ZigbeeLink) и с [WT32-ETH01](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)) (ESP32), как в ZigStar. Об особенностях этих плат, об их прошивке и настройке рассказано по ссылкам в этом абзаце.
+Оба координатора могут работать с двумя вариантами LAN плат - [Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1), (чип тот же, что в проекте ZigbeeLink) и с [WT32-ETH01](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)) (ESP32), как в ZigStar. Об особенностях этих плат, об их прошивке и настройке рассказано по ссылкам в этом абзаце.
 
 Соединения плат показаны на фото. Обратите внимание на разъёмы - используются разъёмы с удлиненными ножками:
 
@@ -62,7 +62,7 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 ![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V5LAN_Schematic.png)
 
-Если плата собирается с [LAN на основе ESP32](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)), то компоненты, обведенные красным - обязательны. Для [LAN платы Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1-(NS1)) они не нужны.
+Если плата собирается с [LAN на основе ESP32](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)), то компоненты, обведенные красным - обязательны. Для [LAN платы Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1) они не нужны.
 
 Расположение компонентов на плате:
 
@@ -104,7 +104,7 @@ V5LAN мною поддерживаться и развиваться не бу�
 
 ![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V6LAN_Schematic.png)
 
-Если плата собирается с [LAN на основе ESP32](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)), то компоненты, обведенные красным - обязательны. Для [LAN платы Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1-(NS1)) они не нужны.
+Если плата собирается с [LAN на основе ESP32](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)), то компоненты, обведенные красным - обязательны. Для [LAN платы Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1) они не нужны.
 
 Расположение компонентов на плате:
 
