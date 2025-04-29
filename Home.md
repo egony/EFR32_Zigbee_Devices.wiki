@@ -12,6 +12,8 @@
 
 Оба координатора могут работать с двумя вариантами LAN плат - [Ebyte NT1](https://www.cdebyte.com/products/NT1), (чип тот же, что в проекте [ZigbeeLink](https://github.com/ZigbeeLink/EFR32_version)) и с [WT32-ETH01](https://aliexpress.ru/popular/wt32-eth01), как в ZigStar.
 
+![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/LAN_Connections.jpg)
+
 Все резисторы и конденсаторы на платах - размера 0805 (C1 и С2 - 1206, но это наследие еще от V3, можно и 0805 поставить).
 
 ⚠️ Внимание! На данном этапе всё прекрасно работает, но проекты считаются экспериментальными. 
