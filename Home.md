@@ -16,7 +16,7 @@
 
 Соединения плат показаны на фото ниже. Для варианта с ESP32 используются разъемы с удлиненными ножками.
 
-![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/LAN_Connections.jpg)
+![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/LAN_connections.jpg)
 
 Все резисторы и конденсаторы на платах - размера 0805 (C1 и С2 - 1206, но это наследие еще от V3, можно и 0805 поставить). Не обозначенные компоненты не используются.
 
