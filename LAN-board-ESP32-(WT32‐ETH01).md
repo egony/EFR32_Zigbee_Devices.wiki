@@ -1,4 +1,4 @@
-![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/LAN_ESP.jpg)
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/LAN_ESP_lite.jpg)
 
 LAN плата [WT32‐ETH01](https://github.com/egnor/wt32-eth01) на [AliExpress](https://aliexpress.ru/popular/wt32-eth01) встречается также в виде [ESP32‐ETH01](https://aliexpress.ru/popular/esp32-eth01). Функционально это одно и то же, но последнее - оно длиннее, и оно - разной степени "качества" сборки.
 
