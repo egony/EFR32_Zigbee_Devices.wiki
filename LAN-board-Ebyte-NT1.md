@@ -11,3 +11,5 @@
 Также можно залить [готовый конфиг](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/firmware/Ebyte_LAN/Ebyte_LAN.config) через [EBYTE Config Tool](https://www.cdebyte.com/products/NT1/4#Downloads). Интерфейс программы интуитивно понятен.
 
 С помощью этой же утилиты можно обновить прошивку платы. Но нужно-ли - не понятно - описаний прошивок нет. Я шью [эту прошивку](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/firmware/Ebyte_LAN/FW-9013-8-16%20neutral.ebin). Работает. Чем она лучше той, что установлена на заводе - без понятия :/
+
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/Ebyte_Config_Tool.PNG)
