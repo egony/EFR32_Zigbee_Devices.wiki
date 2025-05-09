@@ -94,8 +94,6 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 Обновления прошивок EFR32 (от SkyConnect или от slzb07) берите в [этом](https://github.com/darkxst/silabs-firmware-builder) или [этом](https://github.com/Nerivec/silabs-firmware-builder) репозиториях. Если я что-то и выложу, то будет это в [этом разделе](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V5) моего репозитория. Сейчас там просто сохранены бутлоадер и прошивка от slzb07.
 
-За информацией о прошивках LAN плат следите в соответствующих разделах этой Wiki. 
-
 # Координатор V6LAN
 
 Сетевой координатор V6LAN ревизии 1.0 построен на базе модуля RF-Star [RF-BM-MG24B1](https://www.rfstariot.com/rf-bm-mg24b1-ble5-3-matter-zigbee-thread-efr32mg24-module_p105.html) с чипом **EFR32MG24**A410F1536IM48.
