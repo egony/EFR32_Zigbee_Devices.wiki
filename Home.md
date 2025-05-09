@@ -134,9 +134,7 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 Из-за такого расположения антенны корпус от ZigStar не подходит. Пришлось смещать отверстие. Корпус для этой версии платы можно [скачать по этой ссылке](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/files/Egony_V6_rev.1.1ER_Case.zip).
 
-⚠️ СТРАНИЦА В РАЗРАБОТКЕ ⚠️ 
-
-[Прошивку и бутлоадер](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V6/RF-BM-MG24B1) пришлось собирать самому из-за нестандартных подстроечных значений генератора модуля RF-BM-MG24B1. Поэтому не стал брать готовую, но поэтому не был ограничен в выборе ножек чипа :)
+[Прошивку и бутлоадер](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V6/RF-BM-MG24B1) пришлось собирать самому из-за нестандартных подстроечных значений генератора модуля RF-BM-MG24B1.
 
 [Герберы](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/files/V6LAN_rev1.0_gerber.zip) этой платы.
 
