@@ -92,8 +92,6 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 [Герберы](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/files/V5LAN_rev1.1_gerber.zip) этой платы.
 
-⚠️ Внимание! Пока не появятся доступные модули с EFR32MG21 (такие, в которых не нужно будет извращаться с антенным кабелем), координатор V5LAN мною поддерживаться и развиваться не будет - плата проверена, прошивки доступны, нет смысла заморачиваться. 
-
 Обновления прошивок EFR32 (от SkyConnect или от slzb07) берите в [этом](https://github.com/darkxst/silabs-firmware-builder) или [этом](https://github.com/Nerivec/silabs-firmware-builder) репозиториях. Если я что-то и выложу, то будет это в [этом разделе](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V5) моего репозитория. Сейчас там просто сохранены бутлоадер и прошивка от slzb07.
 
 За информацией о прошивках LAN плат следите в соответствующих разделах этой Wiki. 
