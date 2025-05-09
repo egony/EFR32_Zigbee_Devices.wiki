@@ -4,7 +4,7 @@
 
 [Координаторы V4](https://github.com/egony/cc2652p_E72-2G4M20S1E) с чипами cc1352p/cc2652p до сих пор являются надежным и проверенным решением для построения сетей Zigbee. Мне захотелось попробовать в работе чипы EFR32MG21/MG24 и заодно понять, как собирать прошивки для них. Еще один момент - рынок завален USB стиками с EFR32, поэтому мои координаторы будут подключаться по сети Ethernet - в этом тоже хотелось разобраться. 
 
-![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/EFR32_LAN_Coordinators.jpg)
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/EFR32_LAN_Coordinators.jpg)
 
 Сетевые координаторы на EFR32 известны давно, например, [ZigbeeLink](https://github.com/ZigbeeLink/EFR32_version) на LAN чипе от Ebyte, устройства [Tube Gateways](https://github.com/tube0013/tube_gateways) на сетевых модулях ESP32. Я пощипал идеи из этих и других проектов и сделал как вижу :)
 
@@ -12,17 +12,17 @@
 
 Координаторы работают с аппаратным управлением потока данных UART (hardware flow control сигналами RTS и CTS).
 
-Оба координатора могут работать с двумя вариантами LAN плат - [Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1), (чип тот же, что в проекте ZigbeeLink) и с [WT32-ETH01](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)) (ESP32), как в ZigStar. Об особенностях этих плат, об их прошивке и настройке рассказано по ссылкам в этом абзаце.
+Оба координатора могут работать с двумя вариантами LAN плат - [Ebyte NT1](https://github.com/egony/EFR32_Zigbee_Devices/wiki/LAN-board-Ebyte-NT1), (чип тот же, что в проекте ZigbeeLink) и с [WT32-ETH01](https://github.com/egony/EFR32_Zigbee_Devices/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)) (ESP32), как в ZigStar. Об особенностях этих плат, об их прошивке и настройке рассказано по ссылкам в этом абзаце.
 
 Соединения плат показаны на фото. Обратите внимание на разъёмы - используются разъёмы с удлиненными ножками:
 
-![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/LAN_connections.jpg)
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/LAN_connections.jpg)
 
 Все резисторы и конденсаторы на платах - размера 0805 (C1 и С2 - 1206, но это наследие еще от V3, можно и 0805 поставить). Транзисторы - NPN, например BC847C в корпусе SOT-23 (маркировка 1G). Не обозначенные компоненты не используются.
 
 Для заливки бутлоадера в чипы EFR32 потребуется программатор J-Link версии не ниже 9. Процедура отлично описана [в этой статье](https://modkam.ru/2021/02/28/proshivka-stikov-efr32/).
 
-Информация по заливке основной прошивки в сетевые координаторы на EFR32 представлена [на этой странице](https://github.com/egony/EFR32_Zigbee_LAN/wiki/Flashing-EFR32).
+Информация по заливке основной прошивки в сетевые координаторы на EFR32 представлена [на этой странице](https://github.com/egony/EFR32_Zigbee_Devices/wiki/Flashing-EFR32).
 
 Для работы с zigbee2mqtt требуется прописать в конфигурации следующее:
 
@@ -38,7 +38,7 @@
 
 Почему V5LAN? Ну, просто клон стика SkyConnect [назвали V5](https://modkam.ru/2024/01/31/delaem-svoj-personalnyj-home-assistant-skyconnect/), а я приделал к нему LAN (даже два) :) 
 
-![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V5LAN_Coordinator.jpg)
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V5LAN_Coordinator.jpg)
 
 Координатор V5 использует прошивку и bootloader от SkyConnect. Проблема бутлоадера SkyConnect в том, что его невозможно вызвать принудительно, кнопкой. Порывшись в репозитории с [прошивками от darkxst](https://github.com/darkxst/silabs-firmware-builder) стало очевидно, что стик slzb07 использует те же пины, что и SkyConnect, но при этом в его бутлоадер можно войти по кнопке. 
 
@@ -60,13 +60,13 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 Универсальная схема для обеих вариантов LAN плат:
 
-![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V5LAN_Schematic.png)
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V5LAN_Schematic.png)
 
-Если плата собирается с [LAN на основе ESP32](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)), то компоненты, обведенные красным - обязательны. Для [LAN платы Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1) они не нужны.
+Если плата собирается с [LAN на основе ESP32](https://github.com/egony/EFR32_Zigbee_Devices/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)), то компоненты, обведенные красным - обязательны. Для [LAN платы Ebyte NT1](https://github.com/egony/EFR32_Zigbee_Devices/wiki/LAN-board-Ebyte-NT1) они не нужны.
 
 Расположение компонентов на плате:
 
-![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V5LAN_Layout.png)
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V5LAN_Layout.png)
 
 Резистор R10 устанавливается с обратной стороны платы и его расположение там не очень удачно - плата экспериментальная, делалась для проверки всех вариантов, потому так и втиснуто. 
 
@@ -76,13 +76,13 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 В собранном виде V5LAN отлично помещается в печатный корпус для ZigStar.
 
-[Герберы](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/files/V5LAN_rev1.1_gerber.zip) этой платы.
+[Герберы](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/files/V5LAN_rev1.1_gerber.zip) этой платы.
 
 ⚠️ Внимание! 
 
 V5LAN мною поддерживаться и развиваться не будет - прошивки доступны, нет смысла заморачиваться. 
 
-Обновления прошивок EFR32 (от SkyConnect или от slzb07) берите в [этом](https://github.com/darkxst/silabs-firmware-builder) или [этом](https://github.com/Nerivec/silabs-firmware-builder) репозиториях. Если я что-то и выложу, то будет это в [этом разделе](https://github.com/egony/EFR32_Zigbee_LAN/tree/main/firmware/V5) моего репозитория. Сейчас там просто сохранены бутлоадер и прошивка от slzb07.
+Обновления прошивок EFR32 (от SkyConnect или от slzb07) берите в [этом](https://github.com/darkxst/silabs-firmware-builder) или [этом](https://github.com/Nerivec/silabs-firmware-builder) репозиториях. Если я что-то и выложу, то будет это в [этом разделе](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V5) моего репозитория. Сейчас там просто сохранены бутлоадер и прошивка от slzb07.
 
 За информацией о прошивках LAN плат следите в соответствующих разделах этой Wiki. 
 
@@ -90,7 +90,7 @@ V5LAN мною поддерживаться и развиваться не бу�
 
 Координатор V6 ревизии 1.0 построен на базе модуля RF-Star [RF-BM-MG24B1](https://www.rfstariot.com/rf-bm-mg24b1-ble5-3-matter-zigbee-thread-efr32mg24-module_p105.html) с чипом **EFR32MG24**A410F1536IM48.
 
-![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V6LAN_Coordinator.jpg)
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_Coordinator.jpg)
 
 Назначение выводов чипа:
 
@@ -104,13 +104,13 @@ V5LAN мною поддерживаться и развиваться не бу�
 
 Универсальная схема для обеих вариантов LAN плат:
 
-![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V6LAN_Schematic.png)
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_Schematic.png)
 
-Если плата собирается с [LAN на основе ESP32](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)), то компоненты, обведенные красным - обязательны. Для [LAN платы Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1) они не нужны.
+Если плата собирается с [LAN на основе ESP32](https://github.com/egony/EFR32_Zigbee_Devices/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)), то компоненты, обведенные красным - обязательны. Для [LAN платы Ebyte NT1](https://github.com/egony/EFR32_Zigbee_Devices/wiki/LAN-board-Ebyte-NT1) они не нужны.
 
 Расположение компонентов на плате:
 
-![](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/images/V6LAN_Layout.png)
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_Layout.png)
 
 Плата ревизии 1.0 - экспериментальная, делалась для проверки всех вариантов, потому физическая кнопка вызова бутлоадера не разведена. Но и смысла от нее почти нет - она нужна только в случае заливки "не той" прошивки. И в варианте с LAN платой ESP32 бутлоадер можно активировать через веб-страницу. В варианте с LAN платой NT1 можно просто замкнуть указанные контакты перед подачей питания. 
         
@@ -124,9 +124,9 @@ V5LAN мною поддерживаться и развиваться не бу�
 
 ⚠️ СТРАНИЦА В РАЗРАБОТКЕ ⚠️ 
 
-[Прошивку и бутлоадер](https://github.com/egony/EFR32_Zigbee_LAN/tree/main/firmware/V6/RF-BM-MG24B1) пришлось собирать самому из-за нестандартных подстроечных значений генератора модуля RF-BM-MG24B1. Поэтому не стал брать готовую, но поэтому не был ограничен в выборе ножек чипа :)
+[Прошивку и бутлоадер](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V6/RF-BM-MG24B1) пришлось собирать самому из-за нестандартных подстроечных значений генератора модуля RF-BM-MG24B1. Поэтому не стал брать готовую, но поэтому не был ограничен в выборе ножек чипа :)
 
-[Герберы](https://github.com/egony/EFR32_Zigbee_LAN/blob/main/files/V6LAN_rev1.0_gerber.zip) этой платы.
+[Герберы](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/files/V6LAN_rev1.0_gerber.zip) этой платы.
 
 ----
 
