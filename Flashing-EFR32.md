@@ -36,3 +36,4 @@
 
     universal-silabs-flasher --device COM3 flash --firmware zigbee_ncp_115200.gbl
 
+Адрес IP или COM порт следует указать свои, конечно же. 
