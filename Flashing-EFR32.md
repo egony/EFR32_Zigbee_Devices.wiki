@@ -8,11 +8,18 @@
 
     pip install universal-silabs-flasher
 
-Теперь можно проверить, видит ли прошивальщик ваш координатор.
+Теперь нужно отключить все программы, которые используют координатор (zigbee2mqtt, zha итп), и можно проверить, видит ли прошивальщик ваш координатор:
 
     universal-silabs-flasher --device socket://192.266.3.211:6638 probe # <--- для проверки соединения по LAN (IP на свой замените)
 
 или
 
     universal-silabs-flasher COM3 probe # <--- для проверки соединения по UART (COM порт на свой замените)
-    
+
+При успешном соединении будет выдано что-то типа
+
+    INFO Detected ApplicationType.EZSP, version '8.0.2.0 build 397' (8.0.2.0.397) at 115200 baudrate # <--- если была основная прошивка
+
+или
+
+    INFO Detected ApplicationType.GECKO_BOOTLOADER, version '2.5.2' at 115200 baudrate # <--- если прошит только бутлоадер
