@@ -4,9 +4,9 @@
 
 [Координаторы V4](https://github.com/egony/cc2652p_E72-2G4M20S1E) с чипами cc1352p/cc2652p до сих пор являются надежным и проверенным решением для построения сетей Zigbee. Мне захотелось попробовать в работе чипы EFR32MG21/MG24 и заодно понять, как собирать прошивки для них. Также хотелось разобраться с подключением координаторов по сети Ethernet.
 
-## Общая информация
-
 ![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/EFR32_LAN_Coordinators.jpg)
+
+### Общая информация
 
 Сетевые координаторы на EFR32 известны давно, например, [ZigbeeLink](https://github.com/ZigbeeLink/EFR32_version) на LAN чипе от Ebyte, устройства [Tube Gateways](https://github.com/tube0013/tube_gateways) на сетевых модулях ESP32. Я пощипал идеи из этих и других проектов и сделал как вижу :)
 
