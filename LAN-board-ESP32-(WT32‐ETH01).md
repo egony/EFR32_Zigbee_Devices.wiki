@@ -1,3 +1,5 @@
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/LAN_ESP.jpg)
+
 LAN плата [WT32‐ETH01](https://github.com/egnor/wt32-eth01) на [AliExpress](https://aliexpress.ru/popular/wt32-eth01) встречается также в виде [ESP32‐ETH01](https://aliexpress.ru/popular/esp32-eth01). Функционально это одно и то же, но последнее - оно длиннее, и оно - разной степени "качества" сборки.
 
 Плата является мостом UART-LAN, аналогично плате [Ebyte NT1](https://github.com/egony/EFR32_Zigbee_LAN/wiki/LAN-board-Ebyte-NT1). Но при этом может "нажимать кнопки" для удаленной перезагрузки координатора или вызова бутлоадера (хоть последнее обычно не нужно).
