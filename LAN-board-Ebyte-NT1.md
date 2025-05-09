@@ -1,4 +1,4 @@
-![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/LAN_NT1.jpg)
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/LAN_NT1_lite.jpg)
 
 Конвертер UART-Ethernet [Ebyte NT1](https://www.cdebyte.com/products/NT1) построен на базе чипа EBT3001, как и модуль Ebyte NS1. Это простое, недорогое и функциональное решение, которое умеет в аппаратный контроль обмена по UART. 
 
