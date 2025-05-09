@@ -6,8 +6,6 @@
 
 ![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/EFR32_LAN_Coordinators.jpg)
 
-//### Общая информация
-
 Сетевые координаторы на EFR32 известны давно, например, [ZigbeeLink](https://github.com/ZigbeeLink/EFR32_version) на LAN чипе от Ebyte, устройства [Tube Gateways](https://github.com/tube0013/tube_gateways) на сетевых модулях ESP32. Я пощипал идеи из этих и других проектов и сделал как вижу :)
 
 Мои сетевые координаторы выполнены из доступных комплектующих и имеют форм-фактор [ZigStar](https://zig-star.com/projects/zigbee-gw-lan). 
