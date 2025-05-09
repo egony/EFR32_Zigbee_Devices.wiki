@@ -100,9 +100,9 @@ V5LAN мною поддерживаться и развиваться не бу�
 
 За информацией о прошивках LAN плат следите в соответствующих разделах этой Wiki. 
 
-# Координатор V6
+# Координатор V6LAN
 
-Координатор V6 ревизии 1.0 построен на базе модуля RF-Star [RF-BM-MG24B1](https://www.rfstariot.com/rf-bm-mg24b1-ble5-3-matter-zigbee-thread-efr32mg24-module_p105.html) с чипом **EFR32MG24**A410F1536IM48.
+Сетевой координатор V6LAN ревизии 1.0 построен на базе модуля RF-Star [RF-BM-MG24B1](https://www.rfstariot.com/rf-bm-mg24b1-ble5-3-matter-zigbee-thread-efr32mg24-module_p105.html) с чипом **EFR32MG24**A410F1536IM48.
 
 ![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_Coordinator.jpg)
 
