@@ -28,10 +28,10 @@
 
 Для прошивки по LAN сети:
 
-    universal-silabs-flasher --device socket://192.266.3.211:6638 flash --firmware zigbee_ncp_115200.gbl
+    universal-silabs-flasher --device socket://192.266.3.211:6638 flash --firmware zigbee_ncp_firmware.gbl
 
 или через COM-порт:
 
-    universal-silabs-flasher --device COM3 flash --firmware zigbee_ncp_115200.gbl
+    universal-silabs-flasher --device COM3 flash --firmware zigbee_ncp_firmware.gbl
 
-Адрес IP или COM порт следует указать свои, конечно же. 
+Адрес IP или COM порт следует указать свои, конечно же. Как и имя файла прошивки.
