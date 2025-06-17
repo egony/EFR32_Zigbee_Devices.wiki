@@ -70,7 +70,7 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 | RTS | PB00 |
 | BOOT | PA00 |
 
-Универсальная схема для обеих вариантов LAN плат:
+Универсальная схема для обоих вариантов LAN плат:
 
 ![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V5LAN_Schematic.png)
 
@@ -92,9 +92,9 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 Обновления прошивок EFR32 (от SkyConnect или от slzb07) берите в [этом](https://github.com/darkxst/silabs-firmware-builder) или [этом](https://github.com/Nerivec/silabs-firmware-builder) репозиториях. Если я что-то и выложу, то будет это в [этом разделе](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V5) моего репозитория. Сейчас там просто сохранены бутлоадер и прошивка от slzb07.
 
-# Координатор V6LAN
+# Координатор V6LAN rev.1.0
 
-Сетевой координатор V6LAN ревизии 1.0 построен на базе модуля RF-Star [RF-BM-MG24B1](https://www.rfstariot.com/rf-bm-mg24b1-ble5-3-matter-zigbee-thread-efr32mg24-module_p105.html) с чипом **EFR32MG24**A410F1536IM48.
+Сетевой координатор V6LAN ревизии 1.0 построен на базе модуля RF-Star [RF-BM-MG24B1](https://www.rfstariot.com/rf-bm-mg24b1-ble5-3-matter-zigbee-thread-efr32mg24-module_p105.html) с чипом **EFR32MG24**A4**1**0F1536IM48. Этот чип имеет усилитель до 10 dBm, 1536 Kb flash и 256 Kb RAM.
 
 ![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_Coordinator.jpg)
 
@@ -108,7 +108,7 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 | RTS | PB00 |
 | BOOT | PB05 |
 
-Универсальная схема для обеих вариантов LAN плат:
+Универсальная схема для обоих вариантов LAN плат:
 
 ![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_Schematic.png)
 
@@ -131,6 +131,54 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 [Прошивку и бутлоадер](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V6/RF-BM-MG24B1) пришлось собирать самому из-за нестандартных подстроечных значений генератора модуля RF-BM-MG24B1.
 
 [Герберы](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/files/V6LAN_rev1.0_gerber.zip) этой платы.
+
+# Координатор V6LAN rev.2.0
+
+Сетевой координатор V6LAN ревизии 2.0 построен на базе модуля RF-Star [RF-BM-MG24B2i](https://www.rfstariot.com/rf-bm-mg24b2i-matter-zigbee-openthread-ble-multiprotocol-efr32mg24-module_p128.html) с чипом **EFR32MG24**A4**2**0F1536IM48. Этот чип имеет усилитель до 19.5 dBm, 1536 Kb flash и 256 Kb RAM.
+
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_Coordinator.jpg_)
+
+Назначение выводов чипа:
+
+| **Назначение** | MG24 pin |
+| ----- | ----- | 
+| TX | PA05 |
+| RX | PA06 |
+| CTS | PB01 |
+| RTS | PB00 |
+| BOOT | PB05 |
+
+Универсальная схема для обоих вариантов LAN плат:
+
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_rev2.0_Schematic.png)
+
+Если плата собирается с [LAN на основе ESP32](https://github.com/egony/EFR32_Zigbee_Devices/wiki/LAN-board-ESP32-(WT32%E2%80%90ETH01)), то компоненты, обведенные красным - обязательны. Для [LAN платы Ebyte NT1](https://github.com/egony/EFR32_Zigbee_Devices/wiki/LAN-board-Ebyte-NT1) они не нужны.
+
+Расположение компонентов на плате:
+
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_rev2.0_Layout.png)
+
+[Прошивку и бутлоадер](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V6/RF-BM-MG24B2i) пришлось собирать самому из-за нестандартных подстроечных значений генератора модуля RF-BM-MG24B2i.
+
+[Герберы](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/files/V6LAN_rev2.0_gerber.zip) этой платы.
+
+# Координатор V6 USB rev.1.0
+
+USB стик V6 ревизии 1.0 является копией V6LAN rev.2.0 и также построен на базе модуля RF-Star RF-BM-MG24B2i. Назначение выводов чипа то же самое, что и у сетевого собрата.
+
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_Coordinator.jpg_)
+
+Схема стика V6 rev.1.0:
+
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6_rev1.0_Schematic.png)
+
+Расположение компонентов на плате:
+
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6_rev1.0_Layout.png)
+
+[Прошивка и бутлоадер](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V6/RF-BM-MG24B2i) для модуля RF-BM-MG24B2i также подходят от V6LAN rev.2.0.
+
+[Герберы](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/files/V6_rev1.0_gerber.zip) этой платы.
 
 ----
 
