@@ -166,7 +166,7 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 USB стик V6 ревизии 1.0 является копией V6LAN rev.2.0 и также построен на базе модуля RF-Star RF-BM-MG24B2i. Назначение выводов чипа то же самое, что и у сетевого собрата. Отличие только в способе подключения - стик подключается напрямую к компьютеру через USB.
 
-![фото будет позже :)](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6_Stick.jpg)
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6_rev1.0_Coordinator.jpg)
 
 Схема стика V6 rev.1.0:
 
