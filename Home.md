@@ -136,7 +136,7 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 Сетевой координатор V6LAN ревизии 2.0 построен на базе модуля RF-Star [RF-BM-MG24B2i](https://www.rfstariot.com/rf-bm-mg24b2i-matter-zigbee-openthread-ble-multiprotocol-efr32mg24-module_p128.html) с чипом **EFR32MG24**A4**2**0F1536IM48. Этот чип имеет усилитель до 19.5 dBm, 1536 Kb flash и 256 Kb RAM.
 
-![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_Coordinator.jpg_)
+![фото будет позже :)](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_Coordinator_2.0.jpg)
 
 Назначение выводов чипа:
 
@@ -166,7 +166,7 @@ V5LAN построен на базе модуля Ebyte [E104-BT11G-IPX](https:/
 
 USB стик V6 ревизии 1.0 является копией V6LAN rev.2.0 и также построен на базе модуля RF-Star RF-BM-MG24B2i. Назначение выводов чипа то же самое, что и у сетевого собрата. Отличие только в способе подключения - стик подключается напрямую к компьютеру через USB.
 
-![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_Coordinator.jpg_)
+![фото будет позже :)](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6_Stick.jpg)
 
 Схема стика V6 rev.1.0:
 
