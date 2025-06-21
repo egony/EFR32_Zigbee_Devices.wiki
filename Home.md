@@ -183,3 +183,7 @@ USB стик V6 ревизии 1.0 в Zigbee части является коп�
 # Как приобрести
 
 Если вас заинтересовали эти устройства и их более новые версии - обращайтесь в [Telegram](http://t.me/Egony).
+
+----
+
+![](https://github.com/egony/egony.github.io/blob/master/Devices/V6LAN/images/V6LAN_rev2.0_Coordinators_Case.jpg)
