@@ -8,8 +8,6 @@ Sorry, not written yet...
 
 Так появились координаторы V6 (подключение по USB) и V6LAN (подключение по сети Ethernet).
 
-![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/EFR32_LAN_Coordinators.jpg)
-
 ### Общая информация
 
 Координаторы работают с аппаратным управлением потоком данных UART (hardware flow control сигналами RTS и CTS).
@@ -88,7 +86,7 @@ USB стик V6 в Zigbee части является копией V6LAN и та
 
 ![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6_rev1.0_Coordinator.jpg)
 
-Схема стика V6 rev.1.0:
+Схема стика V6:
 
 ![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6_rev1.0_Schematic.png)
 
