@@ -46,8 +46,8 @@
 
 ⚠️ Внимание! Только для координаторов V6 на чипе EFR32MG24!
 
-Если устройство прошито прошивкой координатора, возможно потребуется удалить предыдущие настройки сети и сбросить до заводских параметров. Чтобы это сделать, нужно дополнительно прошить координатор [этой прошивкой](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/firmware/V6/v6_nvm3_clear.gbl). Примерно так:
+Если устройство прошито прошивкой координатора, возможно потребуется удалить предыдущие настройки сети и сбросить до заводских параметров. Чтобы это сделать, нужно дополнительно прошить координатор [этой прошивкой](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/firmware/V6/egony_v6_nvm3_clear.gbl). Примерно так:
 
-    universal-silabs-flasher --device XXX flash --firmware v6_nvm3_clear.gbl
+    universal-silabs-flasher --device XXX flash --firmware egony_v6_nvm3_clear.gbl
 
 После этого координатор запустится "как новый" :) Сама прошивка для очистки памяти была позаимствована [отсюда](https://github.com/Nerivec/silabs-firmware-recovery).
