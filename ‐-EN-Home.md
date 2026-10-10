@@ -8,6 +8,8 @@ Sorry, not written yet...
 
 Так появились координаторы V6 (подключение по USB) и V6LAN (подключение по сети Ethernet).
 
+![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_rev2.0_Coordinators.jpg)
+
 ### Общая информация
 
 Координаторы работают с аппаратным управлением потоком данных UART (hardware flow control сигналами RTS и CTS).
@@ -53,8 +55,6 @@ Sorry, not written yet...
 ### Аппаратное исполнение
 
 Сетевой координатор V6LAN ревизии построен на базе модуля RF-Star [RF-BM-MG24B2i](https://www.rfstariot.com/rf-bm-mg24b2i-matter-zigbee-openthread-ble-multiprotocol-efr32mg24-module_p128.html) с чипом **EFR32MG24**A4**2**0F1536IM48. Этот чип имеет усилитель до 19.5 dBm, 1536 Kb flash и 256 Kb RAM.
-
-![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_rev2.0_Coordinators.jpg)
 
 Назначение выводов чипа:
 
