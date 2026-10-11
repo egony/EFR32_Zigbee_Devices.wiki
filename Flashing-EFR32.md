@@ -48,6 +48,6 @@
 
 Если устройство прошито прошивкой координатора, возможно потребуется удалить предыдущие настройки сети и сбросить до заводских параметров. Чтобы это сделать, нужно дополнительно прошить координатор [этой прошивкой](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/firmware/V6/egony_v6_nvm3_clear.gbl). Примерно так:
 
-    universal-silabs-flasher --device XXX flash --firmware egony_v6_nvm3_clear.gbl
+    universal-silabs-flasher --device COM3 flash --firmware egony_v6_nvm3_clear.gbl # <--- замените COM порт на свой
 
 После этого координатор запустится "как новый" :) Сама прошивка для очистки памяти была позаимствована [отсюда](https://github.com/Nerivec/silabs-firmware-recovery).
