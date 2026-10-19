@@ -72,7 +72,7 @@
 
 ![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6LAN_rev2.0_Layout.png)
 
-[Прошивку и бутлоадер](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V6) пришлось собирать самому из-за нестандартных подстроечных значений генератора модуля RF-BM-MG24B2i.
+[Прошивку и бутлоадер](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V6) пришлось собирать самому из-за нестандартных подстроечных значений генератора модуля RF-BM-MG24B2i. Сейчас сборка прошивок автоматизирована, свежие прошивки смотрите у [Nerivec](https://github.com/Nerivec/silabs-firmware-builder). 
 
 [Герберы](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/files/V6LAN_rev2.0_gerber.zip) этой платы.
 
@@ -90,7 +90,7 @@ USB стик V6 в Zigbee части является копией V6LAN и та
 
 ![](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/images/V6_rev1.0_Layout.png)
 
-[Прошивка и бутлоадер](https://github.com/egony/EFR32_Zigbee_Devices/tree/main/firmware/V6) для модуля RF-BM-MG24B2i те же.
+Прошивка и бутлоадер те же, что и в LAN версии.
 
 [Герберы](https://github.com/egony/EFR32_Zigbee_Devices/blob/main/files/V6_rev1.0_gerber.zip) этой платы.
 
